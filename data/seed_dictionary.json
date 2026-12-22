@@ -1,0 +1,855 @@
+{
+  "version": "1.0.0",
+  "total_signs": 24,
+  "description": "Seed ISL dictionary with procedural skeletal keyframes and grammatical metadata. Marked explicitly as demo/placeholder until validated by native ISL experts.",
+  "signs": [
+    {
+      "sign_id": "isl_hello",
+      "gloss": "HELLO",
+      "english_meanings": ["hello", "hi", "greetings", "hey"],
+      "category": "greetings",
+      "duration": 1.2,
+      "hand_shape": "Flat open hand near right temple",
+      "orientation": "palm forward",
+      "movement": "Salute arc moving outward and forward",
+      "facial_expression": {
+        "eyebrow": "slightly_raised",
+        "mouth": "smile",
+        "head_rotation": [0.0, 0.05, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0.2, 0, 0], "wrist": [0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.3, 0.2, 0.1], "elbow": [0.6, 0.4, 0.2], "wrist": [0.25, 0.35, 0.2] },
+          "right_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0.3] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.3, "mouth_open": 0.1, "smile": 0.6 }
+        },
+        {
+          "time": 0.6,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0.2, 0, 0], "wrist": [0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.4, 0.3, 0.3], "elbow": [0.4, 0.6, 0.4], "wrist": [0.45, 0.3, 0.35] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.1, 0.2, 0.1] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.4, "mouth_open": 0.1, "smile": 0.7 }
+        },
+        {
+          "time": 1.2,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0.1, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0.1, 0, 0], "elbow": [0.1, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.2 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_water",
+      "gloss": "WATER",
+      "english_meanings": ["water", "drink", "aqua", "thirsty"],
+      "category": "needs",
+      "duration": 1.3,
+      "hand_shape": "Three fingers extended (W-shape) or cupped hand towards mouth",
+      "orientation": "palm towards left/inward",
+      "movement": "Index and middle fingers tap near mouth twice",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "pucker_small",
+        "head_rotation": [-0.05, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.2], "elbow": [0.5, 0.4, 0.3], "wrist": [0.1, 0.15, 0.25] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.0, 0.0, 0.8], "rotation": [0.3, 0.2, -0.2] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.2, "smile": 0.0 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.25, 0.25], "elbow": [0.6, 0.5, 0.35], "wrist": [0.08, 0.22, 0.22] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.0, 0.0, 0.8], "rotation": [0.4, 0.2, -0.1] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.3, "smile": 0.0 }
+        },
+        {
+          "time": 0.9,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.2], "elbow": [0.5, 0.4, 0.3], "wrist": [0.1, 0.16, 0.24] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.0, 0.0, 0.8], "rotation": [0.3, 0.2, -0.2] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.1, "smile": 0.0 }
+        },
+        {
+          "time": 1.3,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0.1, 0, 0], "elbow": [0.1, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_need",
+      "gloss": "NEED",
+      "english_meanings": ["need", "want", "require", "must"],
+      "category": "needs",
+      "duration": 1.1,
+      "hand_shape": "Bent index finger or cupped dual hands pulling downwards",
+      "orientation": "palm downward/inward",
+      "movement": "Both hands drop downward firmly once or twice",
+      "facial_expression": {
+        "eyebrow": "furrowed_slight",
+        "mouth": "firm",
+        "head_rotation": [0.05, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.2], "elbow": [-0.4, 0.4, 0.2], "wrist": [-0.15, 0.1, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.1, 0.2], "elbow": [0.4, 0.4, 0.2], "wrist": [0.15, 0.1, 0.3] },
+          "left_hand": { "flexion": [0.5, 0.7, 0.7, 0.7, 0.7], "rotation": [0.4, 0, 0] },
+          "right_hand": { "flexion": [0.5, 0.7, 0.7, 0.7, 0.7], "rotation": [0.4, 0, 0] },
+          "face": { "eyebrow": -0.2, "mouth_open": 0.0, "smile": 0.0 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [-0.2, 0.0, 0.2], "elbow": [-0.3, 0.2, 0.2], "wrist": [-0.15, -0.15, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.0, 0.2], "elbow": [0.3, 0.2, 0.2], "wrist": [0.15, -0.15, 0.3] },
+          "left_hand": { "flexion": [0.6, 0.8, 0.8, 0.8, 0.8], "rotation": [0.6, 0, 0] },
+          "right_hand": { "flexion": [0.6, 0.8, 0.8, 0.8, 0.8], "rotation": [0.6, 0, 0] },
+          "face": { "eyebrow": -0.3, "mouth_open": 0.0, "smile": 0.0 }
+        },
+        {
+          "time": 1.1,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_i",
+      "gloss": "I",
+      "english_meanings": ["i", "me", "my", "myself"],
+      "category": "pronouns",
+      "duration": 0.9,
+      "hand_shape": "Index finger pointing to center chest",
+      "orientation": "inward towards chest",
+      "movement": "Right index finger points to chest",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "neutral",
+        "head_rotation": [0.0, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.1, 0.1, 0.1], "elbow": [0.3, 0.2, 0.2], "wrist": [0.15, 0.0, 0.2] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.8, 0.8, 0.8], "rotation": [-0.3, 0.5, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 0.45,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.1, 0.15, 0.1], "elbow": [0.4, 0.3, 0.1], "wrist": [0.05, 0.05, 0.12] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.9, 0.9, 0.9], "rotation": [-0.4, 0.6, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 0.9,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_you",
+      "gloss": "YOU",
+      "english_meanings": ["you", "your", "yourself"],
+      "category": "pronouns",
+      "duration": 0.9,
+      "hand_shape": "Index finger pointing forward to conversational partner",
+      "orientation": "palm leftward, finger forward",
+      "movement": "Right index finger points forward towards listener",
+      "facial_expression": {
+        "eyebrow": "slightly_raised",
+        "mouth": "neutral",
+        "head_rotation": [0.0, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.1, 0.1], "elbow": [0.3, 0.2, 0.2], "wrist": [0.15, 0.0, 0.2] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.8, 0.8, 0.8], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.2, "mouth_open": 0.0, "smile": 0.2 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.3], "elbow": [0.3, 0.3, 0.4], "wrist": [0.18, 0.1, 0.45] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.9, 0.9, 0.9], "rotation": [0.1, 0.1, 0] },
+          "face": { "eyebrow": 0.3, "mouth_open": 0.0, "smile": 0.2 }
+        },
+        {
+          "time": 0.9,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_thank_you",
+      "gloss": "THANK_YOU",
+      "english_meanings": ["thank you", "thanks", "grateful"],
+      "category": "courtesy",
+      "duration": 1.2,
+      "hand_shape": "Flat open hand touching chin/lips then extending outward and downward",
+      "orientation": "palm facing chest then up/out",
+      "movement": "Right hand touches chin and extends forward gracefully with slight bow",
+      "facial_expression": {
+        "eyebrow": "slightly_raised",
+        "mouth": "gentle_smile",
+        "head_rotation": [0.08, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.08, 0.22, 0.2] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.2, 0.1, 0.1] },
+          "face": { "eyebrow": 0.2, "mouth_open": 0.05, "smile": 0.5 }
+        },
+        {
+          "time": 0.6,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.3, 0.2, 0.3], "elbow": [0.4, 0.3, 0.4], "wrist": [0.25, 0.08, 0.4] },
+          "left_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.0, 0.3, 0.0] },
+          "face": { "eyebrow": 0.3, "mouth_open": 0.05, "smile": 0.6 }
+        },
+        {
+          "time": 1.2,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.2 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_help",
+      "gloss": "HELP",
+      "english_meanings": ["help", "assist", "support"],
+      "category": "needs",
+      "duration": 1.3,
+      "hand_shape": "Left hand flat palm up; Right hand in thumbs-up fist placed on left palm",
+      "orientation": "palm up base, fist on top",
+      "movement": "Both hands move upward together toward listener",
+      "facial_expression": {
+        "eyebrow": "raised",
+        "mouth": "open_slight",
+        "head_rotation": [0.04, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.2], "elbow": [-0.3, 0.3, 0.3], "wrist": [-0.05, -0.05, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.2], "elbow": [0.3, 0.4, 0.3], "wrist": [-0.02, 0.02, 0.32] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.9, 0.9, 0.9, 0.9], "rotation": [0.2, 0, 0] },
+          "face": { "eyebrow": 0.4, "mouth_open": 0.2, "smile": 0.0 }
+        },
+        {
+          "time": 0.7,
+          "left_arm": { "shoulder": [-0.2, 0.2, 0.3], "elbow": [-0.3, 0.4, 0.4], "wrist": [-0.05, 0.12, 0.4] },
+          "right_arm": { "shoulder": [0.2, 0.25, 0.3], "elbow": [0.3, 0.5, 0.4], "wrist": [-0.02, 0.18, 0.42] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.9, 0.9, 0.9, 0.9], "rotation": [0.2, 0, 0] },
+          "face": { "eyebrow": 0.5, "mouth_open": 0.2, "smile": 0.0 }
+        },
+        {
+          "time": 1.3,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_food",
+      "gloss": "FOOD",
+      "english_meanings": ["food", "eat", "meal", "dinner", "lunch"],
+      "category": "needs",
+      "duration": 1.2,
+      "hand_shape": "All fingertips bunched together (O-shape / squashed puppet)",
+      "orientation": "fingertips pointing to mouth",
+      "movement": "Bunched right fingertips tap near lips twice",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "chewing_motion",
+        "head_rotation": [0.0, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.2], "elbow": [0.5, 0.4, 0.3], "wrist": [0.08, 0.2, 0.22] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.6, 0.6, 0.6, 0.6, 0.6], "rotation": [0.2, 0.1, 0.1] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.25, "smile": 0.1 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.22, 0.2], "elbow": [0.5, 0.42, 0.3], "wrist": [0.06, 0.23, 0.18] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.7, 0.7, 0.7, 0.7, 0.7], "rotation": [0.3, 0.1, 0.1] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.1, "smile": 0.2 }
+        },
+        {
+          "time": 1.2,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_name",
+      "gloss": "NAME",
+      "english_meanings": ["name", "called", "title"],
+      "category": "identity",
+      "duration": 1.1,
+      "hand_shape": "H-handshape (index + middle fingers extended, others closed)",
+      "orientation": "fingers crossed / tapping",
+      "movement": "Right two fingers tap left two fingers twice",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "neutral",
+        "head_rotation": [0.0, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.05, 0.05, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.1, 0.1], "elbow": [0.3, 0.3, 0.2], "wrist": [0.02, 0.1, 0.32] },
+          "left_hand": { "flexion": [0.9, 0.0, 0.0, 0.9, 0.9], "rotation": [0, 0.3, 0.5] },
+          "right_hand": { "flexion": [0.9, 0.0, 0.0, 0.9, 0.9], "rotation": [0, -0.3, -0.5] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.04, 0.05, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.1, 0.1], "elbow": [0.3, 0.3, 0.2], "wrist": [-0.02, 0.06, 0.31] },
+          "left_hand": { "flexion": [0.9, 0.0, 0.0, 0.9, 0.9], "rotation": [0, 0.3, 0.5] },
+          "right_hand": { "flexion": [0.9, 0.0, 0.0, 0.9, 0.9], "rotation": [0, -0.3, -0.5] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 1.1,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_what",
+      "gloss": "WHAT",
+      "english_meanings": ["what", "which"],
+      "category": "questions",
+      "duration": 1.2,
+      "hand_shape": "Both hands open, palms facing up, fingers spread",
+      "orientation": "palms up",
+      "movement": "Both hands shake laterally side-to-side",
+      "facial_expression": {
+        "eyebrow": "furrowed",
+        "mouth": "slight_open",
+        "head_rotation": [0.0, 0.05, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.25, 0.1, 0.1], "elbow": [-0.4, 0.3, 0.3], "wrist": [-0.25, 0.0, 0.35] },
+          "right_arm": { "shoulder": [0.25, 0.1, 0.1], "elbow": [0.4, 0.3, 0.3], "wrist": [0.25, 0.0, 0.35] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.4, 0, -0.2] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.4, 0, 0.2] },
+          "face": { "eyebrow": -0.6, "mouth_open": 0.2, "smile": 0.0 }
+        },
+        {
+          "time": 0.6,
+          "left_arm": { "shoulder": [-0.3, 0.1, 0.1], "elbow": [-0.45, 0.3, 0.3], "wrist": [-0.32, 0.02, 0.35] },
+          "right_arm": { "shoulder": [0.3, 0.1, 0.1], "elbow": [0.45, 0.3, 0.3], "wrist": [0.32, 0.02, 0.35] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.4, 0.2, -0.3] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.4, -0.2, 0.3] },
+          "face": { "eyebrow": -0.7, "mouth_open": 0.25, "smile": 0.0 }
+        },
+        {
+          "time": 1.2,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_where",
+      "gloss": "WHERE",
+      "english_meanings": ["where", "location", "place"],
+      "category": "questions",
+      "duration": 1.2,
+      "hand_shape": "Right index finger pointing up, waving side to side",
+      "orientation": "palm forward, finger up",
+      "movement": "Right index finger sweeps left-right with furrowed brow",
+      "facial_expression": {
+        "eyebrow": "furrowed",
+        "mouth": "tight",
+        "head_rotation": [-0.02, 0.04, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.15, 0.25, 0.3] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.9, 0.0, 0.9, 0.9, 0.9], "rotation": [0, 0, -0.2] },
+          "face": { "eyebrow": -0.6, "mouth_open": 0.1, "smile": 0.0 }
+        },
+        {
+          "time": 0.6,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.28, 0.25, 0.3] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.9, 0.0, 0.9, 0.9, 0.9], "rotation": [0, 0, 0.2] },
+          "face": { "eyebrow": -0.7, "mouth_open": 0.1, "smile": 0.0 }
+        },
+        {
+          "time": 1.2,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_go",
+      "gloss": "GO",
+      "english_meanings": ["go", "going", "leave", "depart"],
+      "category": "actions",
+      "duration": 1.0,
+      "hand_shape": "Both index fingers pointing forward and arching away",
+      "orientation": "fingers forward",
+      "movement": "Both hands fling outward and forward away from body",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "neutral",
+        "head_rotation": [0.03, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.15, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.1, 0.1, 0.2] },
+          "right_arm": { "shoulder": [0.15, 0.1, 0.1], "elbow": [0.3, 0.3, 0.2], "wrist": [0.1, 0.1, 0.2] },
+          "left_hand": { "flexion": [0.8, 0.0, 0.8, 0.8, 0.8], "rotation": [0.2, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.8, 0.8, 0.8], "rotation": [0.2, 0, 0] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [-0.2, 0.15, 0.3], "elbow": [-0.3, 0.35, 0.4], "wrist": [-0.15, 0.2, 0.45] },
+          "right_arm": { "shoulder": [0.2, 0.15, 0.3], "elbow": [0.3, 0.35, 0.4], "wrist": [0.15, 0.2, 0.45] },
+          "left_hand": { "flexion": [0.8, 0.0, 0.8, 0.8, 0.8], "rotation": [0.5, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.0, 0.8, 0.8, 0.8], "rotation": [0.5, 0, 0] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 1.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_college",
+      "gloss": "COLLEGE",
+      "english_meanings": ["college", "university", "institute", "campus"],
+      "category": "places",
+      "duration": 1.3,
+      "hand_shape": "Flat left hand base; Right flat hand circles upward and clockwise",
+      "orientation": "palms opposing",
+      "movement": "Right flat palm rises in an upward expanding spiral from left palm",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "neutral",
+        "head_rotation": [0.0, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.05, 0.0, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.1, 0.1], "elbow": [0.3, 0.3, 0.2], "wrist": [-0.02, 0.05, 0.3] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.5, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.2 }
+        },
+        {
+          "time": 0.6,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.05, 0.0, 0.3] },
+          "right_arm": { "shoulder": [0.3, 0.25, 0.2], "elbow": [0.4, 0.45, 0.3], "wrist": [0.15, 0.3, 0.3] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.2, 0.3, 0] },
+          "face": { "eyebrow": 0.2, "mouth_open": 0.05, "smile": 0.3 }
+        },
+        {
+          "time": 1.3,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_home",
+      "gloss": "HOME",
+      "english_meanings": ["home", "house", "residence"],
+      "category": "places",
+      "duration": 1.2,
+      "hand_shape": "Both hands form a peaked roof with fingertips touching at 45 degrees",
+      "orientation": "fingertips touching at center",
+      "movement": "Fingertips meet to form roof, then separate downwards",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "slight_smile",
+        "head_rotation": [0.0, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.2, 0.1], "elbow": [-0.3, 0.4, 0.2], "wrist": [-0.05, 0.25, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.3, 0.4, 0.2], "wrist": [0.05, 0.25, 0.3] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.6] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.0, 0.0, -0.6] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.3 }
+        },
+        {
+          "time": 0.6,
+          "left_arm": { "shoulder": [-0.25, 0.15, 0.1], "elbow": [-0.35, 0.3, 0.2], "wrist": [-0.18, 0.1, 0.3] },
+          "right_arm": { "shoulder": [0.25, 0.15, 0.1], "elbow": [0.35, 0.3, 0.2], "wrist": [0.18, 0.1, 0.3] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.1] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.0, 0.0, -0.1] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.4 }
+        },
+        {
+          "time": 1.2,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_tomorrow",
+      "gloss": "TOMORROW",
+      "english_meanings": ["tomorrow", "future day", "next day"],
+      "category": "time",
+      "duration": 1.1,
+      "hand_shape": "Thumb of right A-handshape touches cheek and rotates forward",
+      "orientation": "palm forward",
+      "movement": "Right fist rotates forward from jaw line",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "neutral",
+        "head_rotation": [0.0, 0.03, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.35, 0.2], "wrist": [0.18, 0.2, 0.2] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.9, 0.9, 0.9, 0.9], "rotation": [0.2, 0, 0] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.2 }
+        },
+        {
+          "time": 0.55,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.25, 0.25, 0.25], "elbow": [0.45, 0.38, 0.35], "wrist": [0.25, 0.22, 0.38] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.9, 0.9, 0.9, 0.9], "rotation": [0.4, 0.3, 0] },
+          "face": { "eyebrow": 0.2, "mouth_open": 0.0, "smile": 0.2 }
+        },
+        {
+          "time": 1.1,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_today",
+      "gloss": "TODAY",
+      "english_meanings": ["today", "now", "present"],
+      "category": "time",
+      "duration": 1.0,
+      "hand_shape": "Both Y-hands or open bent hands dropping downward",
+      "orientation": "palms up",
+      "movement": "Both hands drop downward firmly twice at chest level",
+      "facial_expression": {
+        "eyebrow": "neutral",
+        "mouth": "neutral",
+        "head_rotation": [0.02, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.18, 0.05, 0.25] },
+          "right_arm": { "shoulder": [0.2, 0.1, 0.1], "elbow": [0.3, 0.3, 0.2], "wrist": [0.18, 0.05, 0.25] },
+          "left_hand": { "flexion": [0.0, 0.8, 0.8, 0.8, 0.0], "rotation": [-0.3, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.8, 0.8, 0.8, 0.0], "rotation": [-0.3, 0, 0] },
+          "face": { "eyebrow": 0.1, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 0.5,
+          "left_arm": { "shoulder": [-0.2, 0.05, 0.1], "elbow": [-0.3, 0.2, 0.2], "wrist": [-0.18, -0.1, 0.25] },
+          "right_arm": { "shoulder": [0.2, 0.05, 0.1], "elbow": [0.3, 0.2, 0.2], "wrist": [0.18, -0.1, 0.25] },
+          "left_hand": { "flexion": [0.0, 0.8, 0.8, 0.8, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.8, 0.8, 0.8, 0.0], "rotation": [-0.5, 0, 0] },
+          "face": { "eyebrow": 0.2, "mouth_open": 0.0, "smile": 0.1 }
+        },
+        {
+          "time": 1.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_yes",
+      "gloss": "YES",
+      "english_meanings": ["yes", "correct", "agree", "affirmative"],
+      "category": "courtesy",
+      "duration": 1.0,
+      "hand_shape": "S-hand (fist) nodding up and down",
+      "orientation": "palm forward",
+      "movement": "Right fist mimics head nodding up and down",
+      "facial_expression": {
+        "eyebrow": "raised",
+        "mouth": "smile",
+        "head_rotation": [0.12, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.2, 0.15, 0.25] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.9, 0.9, 0.9, 0.9, 0.9], "rotation": [-0.3, 0, 0] },
+          "face": { "eyebrow": 0.4, "mouth_open": 0.05, "smile": 0.6 }
+        },
+        {
+          "time": 0.45,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.2, 0.08, 0.28] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.9, 0.9, 0.9, 0.9, 0.9], "rotation": [0.5, 0, 0] },
+          "face": { "eyebrow": 0.4, "mouth_open": 0.05, "smile": 0.7 }
+        },
+        {
+          "time": 1.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_no",
+      "gloss": "NO",
+      "english_meanings": ["no", "not", "negative", "disagree"],
+      "category": "courtesy",
+      "duration": 1.0,
+      "hand_shape": "Index and middle fingers snap closed against thumb",
+      "orientation": "palm forward",
+      "movement": "Fingers close sharply onto thumb while head shakes side-to-side",
+      "facial_expression": {
+        "eyebrow": "furrowed",
+        "mouth": "tight",
+        "head_rotation": [0.0, -0.15, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.2, 0.18, 0.25] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.9, 0.9], "rotation": [0.1, 0, 0] },
+          "face": { "eyebrow": -0.5, "mouth_open": 0.0, "smile": -0.3 }
+        },
+        {
+          "time": 0.45,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.2, 0.15, 0.25] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.8, 0.8, 0.8, 0.9, 0.9], "rotation": [0.2, 0, 0] },
+          "face": { "eyebrow": -0.6, "mouth_open": 0.0, "smile": -0.4 }
+        },
+        {
+          "time": 1.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_good",
+      "gloss": "GOOD",
+      "english_meanings": ["good", "well", "fine", "great"],
+      "category": "descriptors",
+      "duration": 1.1,
+      "hand_shape": "Flat right hand from lips drops onto flat palm-up left hand",
+      "orientation": "lips to palm",
+      "movement": "Right hand touches chin/lips then lands on open left palm",
+      "facial_expression": {
+        "eyebrow": "raised",
+        "mouth": "smile",
+        "head_rotation": [0.05, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.05, 0.0, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.06, 0.2, 0.2] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.1, 0.1, 0] },
+          "face": { "eyebrow": 0.3, "mouth_open": 0.05, "smile": 0.6 }
+        },
+        {
+          "time": 0.55,
+          "left_arm": { "shoulder": [-0.2, 0.1, 0.1], "elbow": [-0.3, 0.3, 0.2], "wrist": [-0.05, 0.0, 0.3] },
+          "right_arm": { "shoulder": [0.2, 0.15, 0.15], "elbow": [0.35, 0.35, 0.25], "wrist": [-0.02, 0.04, 0.31] },
+          "left_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [-0.5, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.4, 0.1, 0] },
+          "face": { "eyebrow": 0.4, "mouth_open": 0.05, "smile": 0.7 }
+        },
+        {
+          "time": 1.1,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    },
+    {
+      "sign_id": "isl_bad",
+      "gloss": "BAD",
+      "english_meanings": ["bad", "poor", "unpleasant"],
+      "category": "descriptors",
+      "duration": 1.1,
+      "hand_shape": "Flat right hand from chin flips downward and outward abruptly",
+      "orientation": "palm inward flipping down",
+      "movement": "Right hand touches chin then twists face-down forcefully",
+      "facial_expression": {
+        "eyebrow": "furrowed",
+        "mouth": "frown",
+        "head_rotation": [-0.05, 0.0, 0.0]
+      },
+      "validation_status": "demo",
+      "keyframes": [
+        {
+          "time": 0.0,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.2, 0.2, 0.1], "elbow": [0.4, 0.4, 0.2], "wrist": [0.06, 0.2, 0.2] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.0, 0.0, 0.0, 0.0, 0.0], "rotation": [0.1, 0.1, 0] },
+          "face": { "eyebrow": -0.5, "mouth_open": 0.0, "smile": -0.4 }
+        },
+        {
+          "time": 0.55,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.4, 0.1] },
+          "right_arm": { "shoulder": [0.25, 0.1, 0.2], "elbow": [0.4, 0.2, 0.3], "wrist": [0.22, -0.1, 0.3] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.1, 0.1, 0.1, 0.1, 0.1], "rotation": [0.9, 0.2, 0] },
+          "face": { "eyebrow": -0.6, "mouth_open": 0.0, "smile": -0.5 }
+        },
+        {
+          "time": 1.1,
+          "left_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [-0.2, -0.5, 0.1] },
+          "right_arm": { "shoulder": [0, 0, 0], "elbow": [0, 0, 0], "wrist": [0.2, -0.5, 0.1] },
+          "left_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "right_hand": { "flexion": [0.2, 0.2, 0.2, 0.2, 0.2], "rotation": [0, 0, 0] },
+          "face": { "eyebrow": 0.0, "mouth_open": 0.0, "smile": 0.0 }
+        }
+      ]
+    }
+  ]
+}

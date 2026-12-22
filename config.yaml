@@ -1,0 +1,76 @@
+# SignPal System Configuration
+environment: "development"
+mode: "demo" # demo | research | production
+
+app:
+  title: "SIGNPAL - Real-Time Speech to Indian Sign Language Avatar"
+  version: "1.0.0-research-preview"
+  host: "0.0.0.0"
+  port: 8000
+  debug: true
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://localhost:3000"
+    - "http://127.0.0.1:5173"
+
+database:
+  url: "sqlite+aiosqlite:///./data/signpal.db"
+  echo: false
+
+redis:
+  url: "redis://localhost:6379/0"
+  enabled: false # Gracefully falls back to thread-safe in-memory cache
+
+asr:
+  provider: "faster_whisper" # faster_whisper | mock
+  model_size: "small" # tiny | base | small | medium
+  device: "auto" # cpu | cuda | auto
+  compute_type: "float32"
+  language: "en"
+  max_audio_seconds: 30
+  fallback_to_mock: true
+
+translation:
+  provider: "rule_based" # rule_based | llm | transformer
+  fallback_provider: "rule_based"
+  target_language: "isl"
+  confidence_threshold: 0.70
+  grammar_rules: "data/isl_grammar_rules.json"
+
+motion:
+  generator: "dictionary" # dictionary | neural
+  dictionary_path: "data/seed_dictionary.json"
+  transition_duration: 0.25 # seconds
+  interpolation: "smooth_step" # linear | smooth_step | hermite
+  fps: 30
+
+avatar:
+  engine: "threejs"
+  model_format: "skeletal_rig"
+  default_speed: 1.0
+  render_quality: "high"
+
+training:
+  checkpoints_dir: "ml/checkpoints"
+  default_epochs: 30
+  batch_size: 16
+  learning_rate: 0.001
+  device: "auto"
+
+evaluation:
+  target_accuracy: 0.90 # Explicit 90%+ project target (never claimed unless measured)
+  benchmark_dataset: "data/benchmark_dataset.json"
+
+logging:
+  level: "INFO"
+  format: "json" # json | console
+  sanitize_audio: true # Never log or retain raw audio without explicit consent
+
+fault_tolerance:
+  circuit_breaker:
+    failure_threshold: 3
+    recovery_timeout_seconds: 15.0
+  retry:
+    max_attempts: 3
+    initial_backoff_ms: 100
+    backoff_multiplier: 2.5

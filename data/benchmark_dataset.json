@@ -1,0 +1,94 @@
+{
+  "benchmark_name": "ISL-Bench-v1.0",
+  "version": "1.0.0",
+  "description": "Standardized evaluation benchmark for English to Indian Sign Language (ISL) gloss translation and sign recognition with signer-independent splits.",
+  "target_accuracy": 0.90,
+  "signers": ["signer_01", "signer_02", "signer_03", "signer_04", "signer_05"],
+  "splits": {
+    "train_signers": ["signer_01", "signer_02", "signer_03"],
+    "val_signers": ["signer_04"],
+    "test_signers": ["signer_05"]
+  },
+  "samples": [
+    {
+      "id": "BENCH_001",
+      "english": "Hello, how are you?",
+      "isl_gloss": ["HELLO", "YOU", "HOW"],
+      "signer": "signer_01",
+      "split": "train",
+      "category": "conversational"
+    },
+    {
+      "id": "BENCH_002",
+      "english": "I need some water.",
+      "isl_gloss": ["I", "WATER", "NEED"],
+      "signer": "signer_01",
+      "split": "train",
+      "category": "needs"
+    },
+    {
+      "id": "BENCH_003",
+      "english": "I am going to college tomorrow.",
+      "isl_gloss": ["TOMORROW", "I", "COLLEGE", "GO"],
+      "signer": "signer_02",
+      "split": "train",
+      "category": "travel"
+    },
+    {
+      "id": "BENCH_004",
+      "english": "What is your name?",
+      "isl_gloss": ["YOUR", "NAME", "WHAT"],
+      "signer": "signer_02",
+      "split": "train",
+      "category": "questions"
+    },
+    {
+      "id": "BENCH_005",
+      "english": "Thank you very much.",
+      "isl_gloss": ["THANK_YOU"],
+      "signer": "signer_03",
+      "split": "train",
+      "category": "courtesy"
+    },
+    {
+      "id": "BENCH_006",
+      "english": "Where are you going?",
+      "isl_gloss": ["YOU", "GO", "WHERE"],
+      "signer": "signer_04",
+      "split": "val",
+      "category": "questions"
+    },
+    {
+      "id": "BENCH_007",
+      "english": "I want food today.",
+      "isl_gloss": ["TODAY", "I", "FOOD", "NEED"],
+      "signer": "signer_04",
+      "split": "val",
+      "category": "needs"
+    },
+    {
+      "id": "BENCH_008",
+      "english": "Please help me.",
+      "isl_gloss": ["ME", "HELP"],
+      "signer": "signer_05",
+      "split": "test",
+      "category": "emergency"
+    },
+    {
+      "id": "BENCH_009",
+      "english": "I am going home now.",
+      "isl_gloss": ["NOW", "I", "HOME", "GO"],
+      "signer": "signer_05",
+      "split": "test",
+      "category": "travel"
+    },
+    {
+      "id": "BENCH_010",
+      "english": "Are you good?",
+      "isl_gloss": ["YOU", "GOOD"],
+      "signer": "signer_05",
+      "split": "test",
+      "category": "conversational"
+    }
+  ]
+}

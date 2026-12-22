@@ -1,0 +1,85 @@
+{
+  "language": "Indian Sign Language (ISL)",
+  "canonical_order": ["TIME", "SUBJECT", "OBJECT", "VERB", "NEGATION", "QUESTION"],
+  "rules": [
+    {
+      "id": "time_first",
+      "description": "Temporal adverbs and time references must be moved to the beginning of the sentence.",
+      "triggers": ["tomorrow", "today", "yesterday", "now", "later", "morning", "night", "soon"]
+    },
+    {
+      "id": "question_last",
+      "description": "Interrogative markers (WH-questions) move to the end of the sentence.",
+      "triggers": ["what", "where", "who", "when", "why", "how"]
+    },
+    {
+      "id": "negation_last",
+      "description": "Negation particles (not, no, never, don't, cannot) move to sentence final position after the verb.",
+      "triggers": ["not", "no", "never", "dont", "cant", "cannot", "wont"]
+    },
+    {
+      "id": "drop_auxiliary_and_articles",
+      "description": "Copulas, auxiliary verbs, and articles are omitted in ISL gloss representation.",
+      "omissions": ["is", "am", "are", "was", "were", "been", "being", "the", "a", "an", "to", "of", "do", "does", "did"]
+    },
+    {
+      "id": "subject_object_verb",
+      "description": "English SVO structure is converted to ISL SOV structure.",
+      "pattern": "SUBJECT + OBJECT + VERB"
+    }
+  ],
+  "pronoun_map": {
+    "i": "I",
+    "me": "I",
+    "my": "I",
+    "myself": "I",
+    "you": "YOU",
+    "your": "YOU",
+    "yourself": "YOU"
+  },
+  "vocabulary_lemmas": {
+    "drinking": "WATER",
+    "water": "WATER",
+    "thirsty": "WATER",
+    "food": "FOOD",
+    "eat": "FOOD",
+    "eating": "FOOD",
+    "dinner": "FOOD",
+    "lunch": "FOOD",
+    "need": "NEED",
+    "want": "NEED",
+    "require": "NEED",
+    "help": "HELP",
+    "helping": "HELP",
+    "assist": "HELP",
+    "college": "COLLEGE",
+    "university": "COLLEGE",
+    "school": "COLLEGE",
+    "home": "HOME",
+    "house": "HOME",
+    "go": "GO",
+    "going": "GO",
+    "leave": "GO",
+    "went": "GO",
+    "come": "COME",
+    "coming": "COME",
+    "hello": "HELLO",
+    "hi": "HELLO",
+    "hey": "HELLO",
+    "greetings": "HELLO",
+    "thanks": "THANK_YOU",
+    "thank": "THANK_YOU",
+    "name": "NAME",
+    "called": "NAME",
+    "what": "WHAT",
+    "where": "WHERE",
+    "good": "GOOD",
+    "well": "GOOD",
+    "fine": "GOOD",
+    "bad": "BAD",
+    "yes": "YES",
+    "no": "NO",
+    "today": "TODAY",
+    "tomorrow": "TOMORROW"
+  }
+}
